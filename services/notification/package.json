@@ -15,15 +15,15 @@
     "@logicpath/contracts": "workspace:*",
     "@logicpath/gamification-rules": "workspace:*",
     "@logicpath/service-kit": "workspace:*",
-    "drizzle-orm": "^0.45.3",
-    "nodemailer": "^10.0.13",
-    "zod": "^4.6.5"
+    "drizzle-orm": "^0.45.4",
+    "nodemailer": "^10.6.7",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.4",
     "@types/nodemailer": "^8.0.2",
     "drizzle-kit": "^0.31.11",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "vitest": "^5.0.3"
   }
 }

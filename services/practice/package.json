@@ -16,8 +16,8 @@
     "@logicpath/contracts": "workspace:*",
     "@logicpath/progress-rules": "workspace:*",
     "@logicpath/service-kit": "workspace:*",
-    "drizzle-orm": "^0.45.3",
-    "zod": "^4.6.5"
+    "drizzle-orm": "^0.45.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@logicpath/content": "workspace:*",
@@ -25,7 +25,7 @@
     "@logicpath/progress-service": "workspace:*",
     "@types/node": "^26.6.4",
     "drizzle-kit": "^0.31.11",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "vitest": "^5.0.3"
   }
 }
